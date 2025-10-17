@@ -1,0 +1,136 @@
+/* Fondo rosado pastel */
+body {
+  background: #ffe6f0; /* rosado pastel suave */
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #4a3c3c;
+}
+
+/* Título principal */
+.titulo {
+  text-align: center;
+  font-size: 2.6em;
+  color: #ffffff;
+  background-color: #ff5b9a; /* rosado fuerte */
+  padding: 25px 40px;
+  border-radius: 50px;
+  width: fit-content;
+  margin: 50px auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  font-family: "Playfair Display", serif;
+  letter-spacing: 1px;
+}
+
+/* Frase centrada */
+.frase-final {
+  display: block;
+  text-align: center;
+  font-style: italic;
+  font-size: 1.6em;
+  color: #7a3b6c;
+  margin: 40px auto;
+  background-color: #ffffffc5;
+  padding: 15px 30px;
+  border-radius: 30px;
+  width: fit-content;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Galería inicial */
+.galeria-imagenes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+}
+
+.galeria-imagenes img {
+  width: 270px;
+  height: 170px;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  border: 4px solid #ffb6d1;
+  transition: transform 0.3s ease;
+}
+
+.galeria-imagenes img:hover {
+  transform: scale(1.07);
+}
+
+/* Sección principal */
+.inicio-emprendimiento {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  background-color: #ffffffcc;
+  border-radius: 25px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  margin: 40px 20px;
+}
+
+.img-emprendimiento {
+  width: 420px;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  border: 4px solid #ffb6d1;
+}
+
+.texto-emprendimiento {
+  max-width: 550px;
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #4a235a;
+  background-color: #fff7fa;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-left: 6px solid #ffb6d1;
+  text-align: justify;
+}
+
+/* Subtítulo */
+.subtitulo {
+  font-size: 2em;
+  text-align: center;
+  color: white;
+  background-color: #ff5b9a;
+  padding: 18px 40px;
+  border-radius: 50px;
+  width: fit-content;
+  margin: 50px auto 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  font-family: "Playfair Display", serif;
+}
+
+/* Galería final */
+.galeria-final {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  background-color: #ffffffb8;
+  border-radius: 25px;
+  margin: 20px;
+}
+
+.galeria-final img {
+  width: 260px;
+  height: 160px;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  border: 4px solid #ffb6d1;
+  transition: transform 0.3s ease;
+}
+
+.galeria-final img:hover {
+  transform: scale(1.05);
+}
+
